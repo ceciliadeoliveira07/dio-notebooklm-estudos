@@ -51,10 +51,22 @@ Documentação dos testes, refinamentos e desafios encontrados durante as consul
 
 ### 📚 Glossário de Termos
 
+**Ferramentas de Automação e Bancos de Dados**
+N8N: Um software de automação no qual são construídos e testados fluxos de processos sequenciais (workflows), conectando diferentes ferramentas e bancos de dados para rodarem tarefas de forma integrada
+.
+Airtable: Uma plataforma de banco de dados flexível utilizada para salvar e organizar de forma estruturada as listas de leads qualificadas com todas as suas informações de contato (como nome, biografia, engajamento e quantidade de seguidores)
+.
+Zapi (Z-API): Uma interface de programação (API) integradora do WhatsApp, utilizada para conectar um número de telefone à automação e realizar o disparo automático de mensagens de abordagem para os clientes mapeados
+.
+Rapid API: Uma plataforma de APIs que, nos fluxos de automação do N8N, é empregada especificamente para realizar as consultas e pesquisas automatizadas de termos no buscador do Google
+.
+Lovable: Uma plataforma de desenvolvimento de softwares onde foi criado um CRM personalizado focado em consolidar leads, consultar informações governamentais e rodar agentes de inteligência artificial de vendas
+.
+
 
 ### 🔁 Prompts Reutilizáveis para Revisão
-* `Prompt 1`: *"Atue como um tutor e me faça 3 perguntas de múltipla escolha sobre o tópico [X] para testar meu aprendizado."*
-* `Prompt 2`: *"Crie um resumo executivo em 5 tópicos principais com foco em iniciantes."*
+* `Prompt 1`: *"Eu quero que você abra a página do meu perfil no Instagram usando o Chrome [...] acessa o meu perfil do Instagram em seguida toque na informação seguidores [...] vá analisando um por um onde a ideia é ver se o perfil está com alguma menção de [inserir nichos desejados, ex: marketing, gestão de tráfego, social mídia e/ou agência] se o perfil tiver alguma menção assim guarde em uma lista [...] Quero que você identifique [inserir quantidade, ex: 100] perfis assim"*
+* `Prompt 2`: *"Sua função é encontrar um número de telefone dentro de um código HTML"*
 
 ---
 
