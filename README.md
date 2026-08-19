@@ -46,7 +46,7 @@ Documentação dos testes, refinamentos e desafios encontrados durante as consul
 ## 📖 4. Miniguia de Estudo (Entrega Final)
 
 ### 📌 Resumo Estruturado do Conteúdo
-* **Apresentação em Slides (https://notebook.google.com/notebook/3a582d25-0523-4e8c-a62c-2b68c5c93563/artifact/38bf4368-2804-4c3f-b437-4eb59aa6d804?utm_source=nlm_web_share&utm_medium=google_oo&utm_campaign=art_share_1&utm_content=&utm_smc=nlm_web_share_google_oo_art_share_1)** 
+**[Apresentação em Slides] (https://notebook.google.com/notebook/3a582d25-0523-4e8c-a62c-2b68c5c93563/artifact/38bf4368-2804-4c3f-b437-4eb59aa6d804?utm_source=nlm_web_share&utm_medium=google_oo&utm_campaign=art_share_1&utm_content=&utm_smc=nlm_web_share_google_oo_art_share_1)** 
 * **Ponto 2:** [Outro resumo ou conexão importante feita pelo NotebookLM].
 
 ### 📚 Glossário de Termos
