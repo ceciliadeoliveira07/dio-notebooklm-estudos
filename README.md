@@ -61,4 +61,4 @@ Documentação dos testes, refinamentos e desafios encontrados durante as consul
 ## 👩‍💻 Autora
 * **Nome:** Cecília de Oliveira
 * **GitHub:** [@ceciliadeoliveira07](https://github.com/ceciliadeoliveira07)
-* **LinkedIn:** [Seu Link do LinkedIn]
+* **LinkedIn:** [https://www.linkedin.com/in/cecilia-daumas]
